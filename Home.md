@@ -1,1 +1,1 @@
-# Trash Bandits Level Editor
+# Trash Bandits Level Editor Manual
