@@ -17,4 +17,5 @@
 | HOME               | Max zoom                                           |
 | END                | Min zoom, or zoom to fit selected room             |
 | F5                 | Launch level                                       |
+| F11                | Toggle level layers drawn on top of rooms          |
 | F12                | Set level size to fit room boundaries              |
