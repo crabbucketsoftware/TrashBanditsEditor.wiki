@@ -14,7 +14,7 @@ There are two types of layers:
 Layers are sorted by depth, with layers at the top of the list appearing in front of any layers below them.
 
 ### List of Layers
-(Layers with a * are Tile Layers)
+(* Tile Layers)
  - Ground (False) *
    - Used for creating ground that doesn't "exist," e.g. it has no collisions, and will disappear when the player touches it. Can be used for creating secret areas and hiding collectibles.
 - Triggers
