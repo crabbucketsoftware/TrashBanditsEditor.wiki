@@ -37,6 +37,58 @@ Any assets without special variables or properties are omitted from this list.
    Bounces player upwards on contact if player is falling. Bounce speed scales with player's falling speed on contact.
    * Bounciness - Bounce speed multiplier
 
+   ### Slippery Platform
+   Cannot be climbed or clinged to. Have slightly less friction.
+
+   ### Door
+   Solid platforms unlocked by keys.
+   * Lock Number - Set door "color." Doors can only be unlocked by keys of the same color.
+
+   ### Coin Door
+   Solid platforms unlocked by collecting all coins in the room.
+   * Timer - Starts counting down on first coin collected. All coins in room will respawn if timer reaches 0.
+   * Airborne - If checked, all coins will respawn if player touches ground.
+
+   ### Remote Door
+   Solid platforms which move when activated by a button or other trigger.
+   * Direction - Direction to open. 
+      * 1 - Move upwards
+      * 2 - Move left
+      * 3 - Move down
+      * 4 - Move right
+   * Group - Set group to same number as button or trigger that you want to activate the door.
+   
+   ### Crate
+   Solid platforms which can have each section individually broken if the player moves into them at sufficient speed.
+   * Toughness - Higher value requires player to be moving faster to break it.
+   
+      ### Crate (Exploding)
+      Creates an explosion when destroyed, destroying adjacent crates. Can cause a chain reaction.
+
+      ### Crate (Reinforced)
+      Can only be destroyed by crate explosions.
+
+   ### Dumpster
+   Can be linked with a Teleporter to teleport the player when the player enters.
+   * Index - Set to same value as a Teleporter to link the two together.
+   
+   ### Vent
+   Blows air pushing player upward.
+   * Fan Speed - Controls upward velocity.
+   * Fan Distance - Controls how far from the vent the air should go (meters).
+
+   ### Conveyor Belt
+   Adds velocity to player when player is standing on it.
+   * Mag - Magnitude when active (m/s).
+   * Active - When checked, the belt starts turned on. Otherwise, starts turned off.
+   * Group - Set group to same number as button or trigger that you want to activate the belt.
+
+   ### Lift
+   Adds vertical speed to player when player is clinging to it.
+   * Mag - Magnitude when active (m/s).
+   * Active - When checked, the lift starts turned on. Otherwise, starts turned off.
+   * Group - Set group to same number as button or trigger that you want to activate the lift.
+
    
 # Hazards
    ### Spikes
