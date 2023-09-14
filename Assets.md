@@ -89,7 +89,18 @@ Any assets without special variables or properties are omitted from this list.
    * Active - When checked, the lift starts turned on. Otherwise, starts turned off.
    * Group - Set group to same number as button or trigger that you want to activate the lift.
 
-   
+   ### Grapple Point
+   Can be attached to solid platforms.
+
+   ### Grapple Point (Orange)
+   Instantly restores grapple charge when player connects.
+
+   ### Grapple Point (Flying)
+   Follows a path.
+   * Path - Set this value to match that of a set of Path Nodes with the same "Path" value.
+   * Node - Designates which Path Node to target first, e.g. the Path Node with matching "Path" and "Index" values
+   * Mag  - Speed (m/s)
+
 # Hazards
    ### Spikes
    Kill player on contact. Can be attached to solid platforms.
