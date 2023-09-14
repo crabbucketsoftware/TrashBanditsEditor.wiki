@@ -1,0 +1,30 @@
+Each level and room is comprised of multiple layers. The list of layers can be found on the left side of the editor. You can toggle a layer's visibility on and off by clicking on the "eye" icon next to the layer's name. 
+
+There are two types of layers: 
+
+- ### Asset Layers
+  Used for placing Assets. Assets include platforms, triggers, decorations and more. Many assets have variables that can be adjusted to modify their behavior in game.
+
+  Most assets have a default layer that they will be place into, but can usually be placed manually into any layer.
+
+- ### Tile Layers
+   Used for placing Tiles. Tiles are meant to make up the bulk of the level’s terrain, such as the floors and walls. 
+
+### Layer Depth
+Layers are sorted by depth, with layers at the top of the list appearing in front of any layers below them.
+
+### List of Layers
+(Layers with a * are Tile Layers)
+ - Ground (False) *
+   - Used for creating ground that doesn't "exist," e.g. it has no collisions, and will disappear when the player touches it. Can be used for creating secret areas and hiding collectibles.
+- Triggers
+   - The default layer for triggers. Triggers are assets that typically cause events to happen in the game.
+- DecorationTop
+   - For placing decorations that are drawn on top of the player.
+- Instances
+   - Intended for NPCs and enemies. Also the intended layer for the player.
+- Platforms
+- Ground *
+- DecorationBottom
+- DecorationBottom2
+- Midground *
