@@ -16,6 +16,7 @@
 | ALT + MOVE MOUSE   | Pan camera                                         |
 | HOME               | Max zoom                                           |
 | END                | Min zoom, or zoom to fit selected room             |
+| F1                 | Open Wiki                                          |
 | F5                 | Launch level                                       |
 | F11                | Toggle level layers drawn on top of rooms          |
 | F12                | Set level size to fit room boundaries              |
