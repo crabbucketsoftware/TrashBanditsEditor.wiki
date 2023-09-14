@@ -52,7 +52,7 @@ Assets without special variables or properties are omitted from this list.
    Instantly restores grapple charge when player connects.
 
    ### Launch Platform
-   Will launch itself towards the end of its path on player contact, then return to its original position. 
+   Will launch itself towards its paired "Launch Node" on player contact, then return to its original position. Requires a Launch Node to function. Recommended to only have the launch platform move at right angles.
    * Start Speed - Starting launch speed (m/s)
    * Max Speed - Max launch speed (m/s)
    * Acceleration - Launch acceleration (m/s^2) 
