@@ -22,9 +22,14 @@ Layers are sorted by depth, with layers at the top of the list appearing in fron
 - DecorationTop
    - For placing decorations that are drawn on top of the player.
 - Instances
-   - Intended for NPCs and enemies. Also the intended layer for the player.
+   - The default layer for NPCs, enemies, and collectibles.
 - Platforms
+   - The default layer for stationary and moving platforms.
 - Ground *
+   - Used for building the majority of the level's solid terrain, i.e. floors and walls.
 - DecorationBottom
+   - For placing decorations drawn beneath the player. Recommended for smaller assets such as trash and other clutter.
 - DecorationBottom2
+   - Identical to DecorationBottom, but drawn even lower. Recommended for larger background assets such as fences, power poles, etc. to keep them separate from smaller decorations.
 - Midground *
+   - For drawing "back walls," typically for underground areas.
