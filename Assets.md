@@ -123,8 +123,11 @@ Assets without special variables or properties are omitted from this list.
    Used for creating ropes. "Start" nodes will check for the nearest "End" node with the same index and create a rope between them. "Regular" nodes behave as both Start and End nodes. By default, rope nodes will only connect to nodes in the same room.
    * Index - Set two nodes to have the same index to create a rope between them.
    * Anchor - When unchecked, the rope can swing freely from this end.
+   * Cross Rooms - When checked, allows the node to connect to nodes in other rooms.
    * Length Mult - A ropes length will be multiplied by both the "Length Mult" values of its two nodes.
    * Spark - Periodically create sparks from this end of the rope.
 
    ### Hanging Lantern
    Essentially a Rope Node (End), which has  a lightbulb attached to the end with a light source.
+
+# Triggers
