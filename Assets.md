@@ -124,7 +124,7 @@ Assets without special variables or properties are omitted from this list.
    * Index - Set two nodes to have the same index to create a rope between them.
    * Anchor - When unchecked, the rope can swing freely from this end.
    * Cross Rooms - When checked, allows the node to connect to nodes in other rooms.
-   * Length Mult - A ropes length will be multiplied by both the "Length Mult" values of its two nodes.
+   * Length Mult - A rope's length will be multiplied by both the "Length Mult" values of its two nodes.
    * Spark - Periodically create sparks from this end of the rope.
 
    ### Hanging Lantern
