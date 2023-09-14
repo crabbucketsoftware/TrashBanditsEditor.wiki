@@ -1,4 +1,4 @@
-Rooms are used to create sub-sections of a level, which can be moved within the level. It is recommended to build most of the level's content inside of rooms, rather than in the level's scope.
+Rooms are used to create sub-sections of a level, which can be moved within the level. It is recommended to build most of the level's content inside of rooms, rather than in the level's scope. When a player enters a new room, the camera will pan to the room's boundaries.
 
 ### Creating Rooms
 Rooms can be created by clicking either the Small Room or Large Room button, and dragging into the editor. Small rooms have the default level of zoom, while large rooms are zoomed out further.
