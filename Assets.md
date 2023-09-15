@@ -133,9 +133,34 @@ Assets without special variables or properties are omitted from this list.
 # Triggers
    ### Button
    Activates on player contact, triggering any linked assets. Can be attached to solid platforms.
-   * Group - Button will trigger any assets that have the same "Group" value
-   * Cooldown - Amount of time before button pops up and can be pressed again (seconds)
+   * Group - Button will trigger any assets that have the same "Group" value.
+   * Cooldown - Amount of time before button pops up and can be pressed again (seconds).
    * Trigger On Pop - When checked, the button will trigger assets when it pops up. Can be used to create timed remote doors, for example.
+   
+   ### Camera Ignore
+   Prevents camera from transitioning while player is in contact. Useful for preventing repeated camera transitions in an area with repeated walljumps, for example.   
+
+   ### Checkpoint
+   When the player passes through, sets a checkpoint for respawning on death or restart. Player will be spawned at the top center of the trigger, so keep this free of any obstacles.
+   
+   ### Darkness Trigger
+   Use to set the level's darkness level when the player passes through a specific side. Set to -1 for default darkness.
+
+   ### Enemy Face
+   Causes an enemy to face a specific direction on contact.
+
+   ### Enemy Stop
+   Causes an enemy to stop moving on contact.
+
+   ### Enemy Turn
+   Causes an enemy to turn around on contact.
+
+   ### Fishing Spot
+   Allows player to cast their fishing rod when standing in it.
+
+   ### Path Node
+   Used to create paths for platforms, enemies, etc. To create a path, place multiple path nodes with the same "Path" value. Then, set the "Index" value in the order you want the nodes to be visited, with 0 being the first node.
+   * Loop - By default, when an asset reaches the end of a path, it will reverse direction and go back along the path. Check the "Loop" variable to make it instead travel to the first node in the path and go in a continuous loop.   
 
    ### Settings
    Place in a level to configure various aspects of the level. Recommended to always place one in each level.
@@ -148,3 +173,13 @@ Assets without special variables or properties are omitted from this list.
    * Darkness - Set default darkness level. 0 = no darkness, 1 = complete darkness
    * Cam OOB - When unchecked, if the player is not in the bounds of any room, the game will show a "magnifying glass" view of the player. If checked, the camera will pan to outside the bounds of the room.
    * Seamless - If checked, the camera will no longer be clamped to the boundaries of the player's current room. Gets rid of room transitions.
+
+   ### Teleporter
+   Teleports a player to a teleporter with the same index, including dumpsters.
+
+   ### Truck
+   Serves as the end of the level.
+
+   ### Warning
+   Trigger's a cutscene reminding the player to find the catalytic converter or other collectibles. Use to prevent player from being softlocked by passing a point of no return.
+   
