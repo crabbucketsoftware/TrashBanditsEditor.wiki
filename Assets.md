@@ -1,5 +1,73 @@
 Assets without special variables or properties are omitted from this list.
 
+# Decorations
+   ### Rope Node
+   Used for creating ropes. "Start" nodes will check for the nearest "End" node with the same index and create a rope between them. "Regular" nodes behave as both Start and End nodes. By default, rope nodes will only connect to nodes in the same room.
+   * Index - Set two nodes to have the same index to create a rope between them.
+   * Anchor - When unchecked, the rope can swing freely from this end.
+   * Cross Rooms - When checked, allows the node to connect to nodes in other rooms.
+   * Length Mult - A rope's length will be multiplied by both the "Length Mult" values of its two nodes.
+   * Spark - Periodically create sparks from this end of the rope.
+
+   ### Hanging Lantern
+   Essentially a Rope Node (End), which has  a lightbulb attached to the end with a light source.
+
+# Hazards
+   ### Pit
+   Kill player on contact.
+   * Shift Down - When checked, shifts the pit down one meter at runtime
+
+   ### Spikes
+   Kill player on contact. Can be attached to solid platforms.
+
+   ### Spikes (Hidden)
+   Start retracted. Pop out and become lethal on player contact. Can be attached to solid platforms.
+   * Appear Time - Amount of time between player touching spikes and spikes appearing
+   * Retract Time - Amount of time to stay popped out before retracting
+
+   ### Water
+   Kill player on contact. Trash objects placed in water will float or have an underwater effect applied to them.
+   * Spawn Fish - When checked, spawns fish in water at runtime.
+   
+# Instances
+   ### Apple
+   Immediately restores stamina on collection.   
+   
+   ### Catalytic Converter
+   Must be collected before player can complete level.
+   * Dumpster - Check this box if the converter is in a dumpster room. When the player uses the GPS, it will point to the nearest dumpster.
+   
+   ### Drone
+   Wanders back and forth through the air.
+   * Path - Set this value to match that of a set of Path Nodes with the same "Path" value.
+   * Node - Designates which Path Node to target first, e.g. the Path Node with matching "Path" and "Index" values.
+   * Stationary - Check to have dronestand still.
+   ### Key
+   Used for unlocking doors.
+   * Lock Number - Set key "color." Doors can only be unlocked by keys of the same color.
+
+   ### Orange
+   Immediately restores grapple on collection.
+
+   ### Robot
+   Wanders back and forth.
+   * Stationary - Check to have robot stand still.
+
+     ### Robot (Box)
+     Carries a lootbox. Will flee to the nearest roboport if it spots the player.
+
+   ### Spawner (Drone)
+   Spawns Drones.
+   * Max enemies - If the number of spawned dronesfalls below this number, spawns another.
+   * Cooldown - Time between drone spawns.
+   * Path - Spawned drones will follow this path.
+   * Node - Spawned drones will target this path node first.
+
+   ### Spawner (Robot)
+   Spawns robots.
+   * Max enemies - If the number of spawned robots falls below this number, spawns another.
+   * Cooldown - Time between robot spawns.
+
 # Platforms
    ### Coin Door
    Solid platforms unlocked by collecting all coins in the room.
@@ -99,36 +167,7 @@ Assets without special variables or properties are omitted from this list.
    ### Vent
    Blows air pushing player upward.
    * Fan Speed - Controls upward velocity.
-   * Fan Distance - Controls how far from the vent the air should go (meters). 
-
-# Hazards
-   ### Pit
-   Kill player on contact.
-   * Shift Down - When checked, shifts the pit down one meter at runtime
-
-   ### Spikes
-   Kill player on contact. Can be attached to solid platforms.
-
-   ### Spikes (Hidden)
-   Start retracted. Pop out and become lethal on player contact. Can be attached to solid platforms.
-   * Appear Time - Amount of time between player touching spikes and spikes appearing
-   * Retract Time - Amount of time to stay popped out before retracting
-
-   ### Water
-   Kill player on contact. Trash objects placed in water will float or have an underwater effect applied to them.
-   * Spawn Fish - When checked, spawns fish in water at runtime.
-
-# Decorations
-   ### Rope Node
-   Used for creating ropes. "Start" nodes will check for the nearest "End" node with the same index and create a rope between them. "Regular" nodes behave as both Start and End nodes. By default, rope nodes will only connect to nodes in the same room.
-   * Index - Set two nodes to have the same index to create a rope between them.
-   * Anchor - When unchecked, the rope can swing freely from this end.
-   * Cross Rooms - When checked, allows the node to connect to nodes in other rooms.
-   * Length Mult - A rope's length will be multiplied by both the "Length Mult" values of its two nodes.
-   * Spark - Periodically create sparks from this end of the rope.
-
-   ### Hanging Lantern
-   Essentially a Rope Node (End), which has  a lightbulb attached to the end with a light source.
+   * Fan Distance - Controls how far from the vent the air should extend (meters). 
 
 # Triggers
    ### Button
@@ -182,46 +221,3 @@ Assets without special variables or properties are omitted from this list.
 
    ### Warning
    Trigger's a cutscene reminding the player to find the catalytic converter or other collectibles. Use to prevent player from being softlocked by passing a point of no return.
-   
-# Instances
-   ### Apple
-   Immediately restores stamina on collection.   
-   
-   ### Catalytic Converter
-   Must be collected before player can complete level.
-   * Dumpster - Check this box if the converter is in a dumpster room. When the player uses the GPS, it will point to the nearest dumpster.
-   
-   ### Drone
-   Wanders back and forth through the air.
-   * Path - Set this value to match that of a set of Path Nodes with the same "Path" value.
-   * Node - Designates which Path Node to target first, e.g. the Path Node with matching "Path" and "Index" values.
-   * Stationary - Check to have dronestand still.
-   ### Key
-   Used for unlocking doors.
-   * Lock Number - Set key "color." Doors can only be unlocked by keys of the same color.
-
-   ### Orange
-   Immediately restores grapple on collection.
-
-   ### Robot
-   Wanders back and forth.
-   * Stationary - Check to have robot stand still.
-
-     ### Robot (Box)
-     Carries a lootbox. Will flee to the nearest roboport if it spots the player.
-
-   ### Spawner (Drone)
-   Spawns Drones.
-   * Max enemies - If the number of spawned dronesfalls below this number, spawns another.
-   * Cooldown - Time between drone spawns.
-   * Path - Spawned drones will follow this path.
-   * Node - Spawned drones will target this path node first.
-
-   ### Spawner (Robot)
-   Spawns robots.
-   * Max enemies - If the number of spawned robots falls below this number, spawns another.
-   * Cooldown - Time between robot spawns.
-
-   
-   
-   
