@@ -210,7 +210,7 @@ Assets without special variables or properties are omitted from this list.
      ### Robot (Box)
      Carries a lootbox. Will flee to the nearest roboport if it spots the player.
 
-   ### Spawner (Robot)
+   ### Spawner (Drone)
    Spawns Drones.
    * Max enemies - If the number of spawned dronesfalls below this number, spawns another.
    * Cooldown - Time between drone spawns.
