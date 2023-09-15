@@ -22,7 +22,7 @@ Layers are sorted by depth, with layers at the top of the list appearing in fron
 - DecorationTop
    - For placing decorations that are drawn on top of the player.
 - Instances
-   - The default layer for NPCs, enemies, and collectibles.
+   - The default layer for NPCs, enemies, and collectibles. Also the layer the player is spawned into.
 - Platforms
    - The default layer for stationary and moving platforms.
 - Ground *
