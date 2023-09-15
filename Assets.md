@@ -183,3 +183,45 @@ Assets without special variables or properties are omitted from this list.
    ### Warning
    Trigger's a cutscene reminding the player to find the catalytic converter or other collectibles. Use to prevent player from being softlocked by passing a point of no return.
    
+### Instances
+   ### Apple
+   Immediately restores stamina on collection.   
+   
+   ### Catalytic Converter
+   Must be collected before player can complete level.
+   * Dumpster - Check this box if the converter is in a dumpster room. When the player uses the GPS, it will point to the nearest dumpster.
+   
+   ### Drone
+   Wanders back and forth through the air.
+   * Path - Set this value to match that of a set of Path Nodes with the same "Path" value.
+   * Node - Designates which Path Node to target first, e.g. the Path Node with matching "Path" and "Index" values.
+   * Stationary - Check to have dronestand still.
+   ### Key
+   Used for unlocking doors.
+   * Lock Number - Set key "color." Doors can only be unlocked by keys of the same color.
+
+   ### Orange
+   Immediately restores grapple on collection.
+
+   ### Robot
+   Wanders back and forth.
+   * Stationary - Check to have robot stand still.
+
+     ### Robot (Box)
+     Carries a lootbox. Will flee to the nearest roboport if it spots the player.
+
+   ### Spawner (Robot)
+   Spawns Drones.
+   * Max enemies - If the number of spawned dronesfalls below this number, spawns another.
+   * Cooldown - Time between drone spawns.
+   * Path - Spawned drones will follow this path.
+   * Node - Spawned drones will target this path node first.
+
+   ### Spawner (Robot)
+   Spawns robots.
+   * Max enemies - If the number of spawned robots falls below this number, spawns another.
+   * Cooldown - Time between robot spawns.
+
+   
+   
+   
