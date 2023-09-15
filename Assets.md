@@ -131,3 +131,20 @@ Assets without special variables or properties are omitted from this list.
    Essentially a Rope Node (End), which has  a lightbulb attached to the end with a light source.
 
 # Triggers
+   ### Button
+   Activates on player contact, triggering any linked assets. Can be attached to solid platforms.
+   * Group - Button will trigger any assets that have the same "Group" value
+   * Cooldown - Amount of time before button pops up and can be pressed again (seconds)
+   * Trigger On Pop - When checked, the button will trigger assets when it pops up. Can be used to create timed remote doors, for example.
+
+   ### Settings
+   Place in a level to configure various aspects of the level. Recommended to always place one in each level.
+   * Background - Change this value to set the level's background
+     * 1 - Sunny
+     * 2 - Overcast
+     * 3 - Raining
+     * 4 - Random
+   * Gold Time / Silver Time / Bronze Time - Set medal times (seconds)
+   * Darkness - Set default darkness level. 0 = no darkness, 1 = complete darkness
+   * Cam OOB - When unchecked, if the player is not in the bounds of any room, the game will show a "magnifying glass" view of the player. If checked, the camera will pan to outside the bounds of the room.
+   * Seamless - If checked, the camera will no longer be clamped to the boundaries of the player's current room. Gets rid of room transitions.
