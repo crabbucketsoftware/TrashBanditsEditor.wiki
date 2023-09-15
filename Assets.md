@@ -183,7 +183,7 @@ Assets without special variables or properties are omitted from this list.
    ### Warning
    Trigger's a cutscene reminding the player to find the catalytic converter or other collectibles. Use to prevent player from being softlocked by passing a point of no return.
    
-### Instances
+# Instances
    ### Apple
    Immediately restores stamina on collection.   
    
