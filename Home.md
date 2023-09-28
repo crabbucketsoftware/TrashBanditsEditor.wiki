@@ -1,1 +1,1 @@
-# Table Of Contents
+Welcome to the Trash Bandits Level Editor Wiki!
