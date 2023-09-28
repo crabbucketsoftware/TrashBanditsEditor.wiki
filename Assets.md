@@ -204,10 +204,15 @@ Assets without special variables or properties are omitted from this list.
    ### Settings
    Place in a level to configure various aspects of the level. Recommended to always place one in each level.
    * Background - Change this value to set the level's background
-     * 1 - Sunny
-     * 2 - Overcast
-     * 3 - Raining
-     * 4 - Random
+     * 1 - Dump (Sunny)
+     * 2 - Dump (Overcast)
+     * 3 - Dump (Raining)
+     * 4 - Dump (Random)
+     * 5 - Grass (Sunny)
+     * 6 - Grass (Overcast)
+     * 7 - Grass (Raining)
+     * 8 - Grass (Random)
+   * BG Offset - Set the starting x offset for the cranes / radio towers in the background. Set to -1 for random
    * Gold Time / Silver Time / Bronze Time - Set medal times (seconds)
    * Darkness - Set default darkness level. 0 = no darkness, 1 = complete darkness
    * Cam OOB - When unchecked, if the player is not in the bounds of any room, the game will show a "magnifying glass" view of the player. If checked, the camera will pan to outside the bounds of the room.
