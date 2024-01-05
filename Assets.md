@@ -13,9 +13,20 @@ Assets without special variables or properties are omitted from this list.
    Essentially a Rope Node (End), which has  a lightbulb attached to the end with a light source.
 
 # Hazards
+   ### Camera
+   Creates a vision cone which will detect the player.
+   * Range - Vision cone distance.
+   * Speed - Detection speed.
+   * Width - Vision cone width.
+   * Variation - Camera angle.
+
+   ### Laser
+   Creates a laser that is blocked by solid terrain and platforms. Can be toggled by triggers.
+   * Start Active - Toggle whether to start emitting laser.
+
    ### Pit
    Kill player on contact.
-   * Shift Down - When checked, shifts the pit down one meter at runtime
+   * Shift Down - When checked, shifts the pit down one meter at runtime.
 
    ### Spikes
    Kill player on contact. Can be attached to solid platforms.
@@ -192,16 +203,23 @@ Assets without special variables or properties are omitted from this list.
    Bounces player upwards on contact if player is falling. Bounce speed scales with player's falling speed on contact.
    * Bounciness - Bounce speed multiplier.
    
+   ### Track
+   Track for Shopping Carts to drive on.
+      ### Track (Turn)
+      Will force cart to face the indicated direction.
+      ### Track (Boost)
+      Increases cart speed.
+
    ### Vent
    Blows air pushing player upward.
    * Fan Speed - Controls upward velocity.
    * Fan Distance - Controls how far from the vent the air should extend (meters). 
    
    ### Windup Platform
-   Descends when player lands on it. Once it reaches the bottom of its path, will launch back up to the top.
+   Descends when player lands on it. Once it reaches the bottom of its path, will launch back up to the top. Will set its top and bottom bounds to be the positions of the two nearest Windup Nodes.
    * Resistance - Multiplier for deceleration.
    * Speed - Multiplier for how fast to move when player lands.
-
+ 
    ### Zipline Node
    Creates a zipline between itself and another Zipline Node.
    * Index - Set two nodes to matching values to create a zipline between them.
@@ -237,6 +255,13 @@ Assets without special variables or properties are omitted from this list.
    ### Path Node
    Used to create paths for platforms, enemies, etc. To create a path, place multiple path nodes with the same "Path" value. Then, set the "Index" value in the order you want the nodes to be visited, with 0 being the first node.
    * Loop - By default, when an asset reaches the end of a path, it will reverse direction and go back along the path. Check the "Loop" variable to make it instead travel to the first node in the path and go in a continuous loop.   
+
+   ### Platform Timer
+   Will toggle platforms in its "Toggle Group" on a regular interval. Can be toggled.
+   * Cross Rooms - Whether to affect platforms outside the room.
+   * Group - Index for its own group (e.g. for being toggled by other triggers)
+   * Cycle - Set to >0 to cycle through different variations and only toggle platforms matching that number. Only applicable to Alternating Platforms.
+   * Toggle Group - Index of platforms to toggle.
 
    ### Settings
    Place in a level to configure various aspects of the level. Recommended to always place one in each level.
