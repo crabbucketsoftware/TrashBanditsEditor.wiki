@@ -68,11 +68,25 @@ Assets without special variables or properties are omitted from this list.
    * Max enemies - If the number of spawned robots falls below this number, spawns another.
    * Cooldown - Time between robot spawns.
 
-# Platforms
+# Platforms   
+   ### A/C Unit
+   Shakes when player lands on it, then falls when player leaves.
+
+   ### Alternating Platform
+   Alternates between tangible and intangible when triggered by a Platform Timer.
+   * Variation - Changes color
+   * Hidden - Whether to start as intangible
+   * Group - Index to match with Platform Timer
+
    ### Coin Door
    Solid platforms unlocked by collecting all coins in the room.
    * Timer - Starts counting down on first coin collected. All coins in room will respawn if timer reaches 0.
    * Airborne - If checked, all coins will respawn if player touches ground.
+
+   ### Counter Platform
+   Count decreases when player lands on it. Disappears when count reaches 0.
+   * Count - Max count.
+   * Timer - How long to wait before respawning.
 
    ### Conveyor Belt
    Adds velocity to player when player is standing on it.
@@ -96,6 +110,11 @@ Assets without special variables or properties are omitted from this list.
    ### Door
    Solid platforms unlocked by keys.
    * Lock Number - Set door "color." Doors can only be unlocked by keys of the same color.
+   
+   ### Duct
+   Can be linked with another Duct to teleport the player between them.
+   * Index - Set to same value as another Duct to link the two together.   
+   * Cross Rooms - Set whether or not to link with Ducts in different rooms   
 
    ### Dumpster
    Can be linked with a Teleporter to teleport the player when the player enters.
@@ -168,7 +187,11 @@ Assets without special variables or properties are omitted from this list.
    Blows air pushing player upward.
    * Fan Speed - Controls upward velocity.
    * Fan Distance - Controls how far from the vent the air should extend (meters). 
-
+   
+   ### Windup Platform
+   Descends when player lands on it. Once it reaches the bottom of its path, will launch back up to the top.
+   * Resistance - Multiplier for deceleration.
+   * Speed - Multiplier for how fast to move when player lands.
 # Triggers
    ### Button
    Activates on player contact, triggering any linked assets. Can be attached to solid platforms.
