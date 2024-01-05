@@ -44,6 +44,16 @@ Assets without special variables or properties are omitted from this list.
    ### Apple
    Immediately restores stamina on collection.   
    
+   ### Bird
+   Player can jump into bird to be lifted vertically. Restores grapple charge and stamina.
+   * Stamina - Number of seconds bird can hold player.
+
+   ### Box
+   Player can hide in box to avoid detection from Cameras.
+
+   ### Box Spawner
+   Spawn Boxes. If Box is destroyed, spawns another.
+
    ### Catalytic Converter
    Must be collected before player can complete level.
    * Dumpster - Check this box if the converter is in a dumpster room. When the player uses the GPS, it will point to the nearest dumpster.
