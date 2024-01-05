@@ -166,14 +166,23 @@ Assets without special variables or properties are omitted from this list.
       * 4 - Move right
    * Group - Set group to same number as button or trigger that you want to activate the door.
 
+   ### Scissor Lift
+   Can be interacted with by the player and moved around. Must be placed within a Lift Zone, which will set the Scissor Lift's bounds.
+
    ### Semisolid Platform
    Allow player to pass through from the bottom.
+   
+   ### Shopping Cart
+   Player can jump in and ride. Destroyed if it hits the ground or a wall.
+
+   ### Shopping Cart Spawner
+   Creates Shopping Carts. If the cart it created is destroyed, will spawn another.   
 
    ### Sinking Platform
    Will sink on player contact, and return to original position while player is not standing on it. Semisolid.
 
    ### Slippery Platform
-   Cannot be climbed or clinged to. Have slightly less friction.
+   Cannot be climbed or clung to. Have slightly less friction.
 
    ### Spring
    Bounces player on contact. Can be attached to solid platforms.
@@ -192,6 +201,11 @@ Assets without special variables or properties are omitted from this list.
    Descends when player lands on it. Once it reaches the bottom of its path, will launch back up to the top.
    * Resistance - Multiplier for deceleration.
    * Speed - Multiplier for how fast to move when player lands.
+
+   ### Zipline Node
+   Creates a zipline between itself and another Zipline Node.
+   * Index - Set two nodes to matching values to create a zipline between them.
+   * Cross Rooms - Toggle whether to connect to nodes outside the room.
 # Triggers
    ### Button
    Activates on player contact, triggering any linked assets. Can be attached to solid platforms.
