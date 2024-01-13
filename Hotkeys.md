@@ -10,6 +10,7 @@
 | SHIFT + R          | Rotate asset(s) clockwise                          |
 | X                  | Flip asset(s) horizontally                         |
 | Y                  | Flip asset(s) vertically                           |
+| Q                  | Show what layers assets are placed on              |
 | DELETE             | Delete selected asset(s)                           |
 | SHIFT + LEFT CLICK | Hold to select multiple assets                     |
 | RIGHT CLICK        | Place random trash while “TRASH” group is selected |
