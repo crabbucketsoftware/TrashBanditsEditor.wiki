@@ -1,6 +1,9 @@
 Assets without special variables or properties are omitted from this list.
 
 # Decorations
+   ### Monitor
+   Used to display the area of the game screen captured by a Capture Zone with the same "index" value. Must be in the same room as the Capture Zone in order to function.
+
    ### Rope Node
    Used for creating ropes. "Start" nodes will check for the nearest "End" node with the same index and create a rope between them. "Regular" nodes behave as both Start and End nodes. By default, rope nodes will only connect to nodes in the same room.
    * Index - Set two nodes to have the same index to create a rope between them.
@@ -242,7 +245,10 @@ Assets without special variables or properties are omitted from this list.
    * Trigger On Pop - When checked, the button will trigger assets when it pops up. Can be used to create timed remote doors, for example.
    
    ### Camera Ignore
-   Prevents camera from transitioning while player is in contact. Useful for preventing repeated camera transitions in an area with repeated walljumps, for example.   
+   Prevents camera from transitioning while player is in contact. Useful for preventing repeated camera transitions in an area with repeated walljumps, for example.  
+
+   ### Capture Zone
+   Captures the area of the game screen within its bounding box. This can then be displayed on a Monitor with the same "index" value. Note that the capture zone and monitor must be in the same room to function. One capture zone can be linked to multiple monitors.   
 
    ### Checkpoint
    When the player passes through, sets a checkpoint for respawning on death or restart. Player will be spawned at the top center of the trigger, so keep this free of any obstacles.
