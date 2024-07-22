@@ -266,6 +266,13 @@ Assets without special variables or properties are omitted from this list.
 
    ### Fishing Spot
    Allows player to cast their fishing rod when standing in it.
+   
+   ### Lift Remote
+   Allows the player to remotely control a scissor lift
+   * Group - set to the same number as a scissor lift to connect the lift to the remote.
+
+   ### Lift Zone
+   Sets the boundaries for any scissor lift placed inside.   
 
    ### Path Node
    Used to create paths for platforms, enemies, etc. To create a path, place multiple path nodes with the same "Path" value. Then, set the "Index" value in the order you want the nodes to be visited, with 0 being the first node.
@@ -294,6 +301,9 @@ Assets without special variables or properties are omitted from this list.
    * Darkness - Set default darkness level. 0 = no darkness, 1 = complete darkness
    * Cam OOB - When unchecked, if the player is not in the bounds of any room, the game will show a "magnifying glass" view of the player. If checked, the camera will pan to outside the bounds of the room.
    * Seamless - If checked, the camera will no longer be clamped to the boundaries of the player's current room. Gets rid of room transitions.
+
+   ### Soft Ceiling
+   * Prevents player from climbing or walljumping while inside its bounds.
 
    ### Teleporter
    Teleports a player to a teleporter with the same index, including dumpsters.
