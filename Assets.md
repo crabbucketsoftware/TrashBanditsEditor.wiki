@@ -100,12 +100,11 @@ Assets without special variables or properties are omitted from this list.
    Alternates between tangible and intangible when triggered by a Platform Timer.
    * Variation - Changes color
    * Hidden - Whether to start as intangible
-   * Group - Index to match with Platform Timer
+   * Group - Index to match with Platform Timer or other trigger
 
    ### Coin Door
    Solid platforms unlocked by collecting all coins in the room.
    * Timer - Starts counting down on first coin collected. All coins in room will respawn if timer reaches 0.
-   * Airborne - If checked, all coins will respawn if player touches ground.
 
    ### Counter Platform
    Count decreases when player lands on it. Disappears when count reaches 0.
@@ -192,6 +191,7 @@ Assets without special variables or properties are omitted from this list.
 
    ### Scissor Lift
    Can be interacted with by the player and moved around. Must be placed within a Lift Zone, which will set the Scissor Lift's bounds.
+   * Group - Set group to same number as Lift Remote to make this lift remote controllable
 
    ### Semisolid Platform
    Allow player to pass through from the bottom.
