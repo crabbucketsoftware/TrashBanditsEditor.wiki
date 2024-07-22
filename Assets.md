@@ -218,10 +218,12 @@ Assets without special variables or properties are omitted from this list.
    
    ### Track
    Track for Shopping Carts to drive on.
-      ### Track (Turn)
+      * Track (Turn)
       Will force cart to face the indicated direction.
-      ### Track (Boost)
+      * Track (Boost)
       Increases cart speed.
+      * Track (Trigger)
+      Acts as a switch, but only activates when player passes through in a shopping cart
 
    ### Vent
    Blows air pushing player upward.
